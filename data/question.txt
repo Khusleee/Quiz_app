@@ -1,0 +1,3 @@
+t|am I alive?|true
+m|who am i|french,me,him|b
+m|city in europe|paris,new york,berlin|ac
