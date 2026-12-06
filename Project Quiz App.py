@@ -46,8 +46,8 @@ DATA = os.path.join(HERE, "data", "question.txt")
 #
 #   Our topic is Quiz app
 #   One record is one Question
-#   It has these fields Question type, question,(options), answer
-#   In the file, one record looks like m|What is the capital of France?|paris,berlin,madrid,rome|1
+#   It has these fields Question type, question, answer
+#   In the file, one record looks like m|What is the capital of France?|paris
 #
 # Example, from the worked to-do manager in examples/:
 #   One record is one task. Fields: text, done.
